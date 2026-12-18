@@ -1,0 +1,11 @@
+Order Id,order_dt,shipping_mode,market,customer_segment,sales_total,days_scheduled,actual_late,risk_score,predicted_late_05,priority_rank
+77149,2018-01-31 04:22:00,First Class,Pacific Asia,Corporate,179.1300049,1,1,1.0,1,1210
+63139,2017-07-10 16:03:00,First Class,Europe,Consumer,163.9900055,1,1,1.0,1,2
+63138,2017-07-10 15:42:00,First Class,Europe,Consumer,263.9700012,1,1,1.0,1,1
+77148,2018-01-31 04:01:00,First Class,Pacific Asia,Consumer,176.9700012,1,1,1.0,1,1209
+77187,2018-01-31 17:41:00,First Class,Pacific Asia,Home Office,183.4499969,1,1,1.0,1,1211
+77147,2018-01-31 03:40:00,First Class,Pacific Asia,Consumer,172.6600037,1,1,1.0,1,1208
+69461,2017-10-10 22:55:00,First Class,Europe,Corporate,406.8399963,1,1,1.0,1,527
+69463,2017-10-10 23:37:00,First Class,Europe,Home Office,420.3999939,1,1,1.0,1,528
+77133,2018-01-30 22:46:00,First Class,Pacific Asia,Consumer,183.4499969,1,1,1.0,1,1205
+65338,2017-08-11 18:27:00,First Class,Europe,Corporate,683.6400222599999,1,1,1.0,1,198

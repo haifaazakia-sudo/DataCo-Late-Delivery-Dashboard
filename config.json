@@ -1,0 +1,28 @@
+{
+  "project": "DataCo Late Delivery Risk Dashboard",
+  "model": "RandomForestClassifier",
+  "target": "is_late = 1 when Delivery Status == Late delivery; canceled orders excluded",
+  "feature_columns": [
+    "shipping_mode",
+    "market",
+    "customer_segment",
+    "order_hour",
+    "order_weekday",
+    "order_month",
+    "days_scheduled",
+    "sales_total",
+    "order_quantity",
+    "item_count"
+  ],
+  "forbidden_columns": [
+    "days_real",
+    "delivery_status",
+    "late_risk_source",
+    "shipping_dt",
+    "Days for shipping (real)",
+    "Delivery Status",
+    "Late_delivery_risk"
+  ],
+  "prediction_threshold": 0.5,
+  "note": "Skor risiko adalah estimasi model dan bukan kepastian keterlambatan."
+}
